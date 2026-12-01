@@ -2,7 +2,120 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>Title</title>
+        <title>emotional dysregulation</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+    body {
+        background: #cca5b3;    
+            display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-size: 100px;
+    font-family: "Bubbles";
+    color: #5c635e;
+  text-shadow: 3px 1px 6px #ffffff, 0 0 6px black;
+        }
+             p {
+     
+      padding: 0 5%;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+a {
+    color: white;
+    position: fixed;     
+    bottom: 30px;       
+    right: 40px;    
+    opacity: 0;                     
+    animation: fadeIn 4s 4s forwards;
+}
+#emotional{
+    color: #75505c;
+     align-self: end;
+    padding-right: 10px;
+      padding-bottom: 800px;
+      animation-delay: 0s;
+      text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3); 
+       animation-delay: 0s;
+                
+            }
+     #desc {
+         padding-top: 200px;
+         padding-left: -100px;
+               display: flex;
+    justify-content: center;
+         animation-delay: 0.5s;
+           animation: fadeIn 2s 2s forwards;
+                
+            }
+                @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    .flower {
+      position: fixed;
+      width: 350px;
+      height: 350px;
+      z-index: -1;                 
+      opacity: 0;
+      transform-origin: center;
+      animation: bloom 3s ease-out forwards;
+    }
+    .bottom-left {
+      left: -70px;
+      bottom: -70px;
+    }
+    .top-right {
+      right: -70px;
+      top: -70px;
+      animation-delay: 1s;        
+    }
+    @keyframes bloom {
+      from { opacity: 0; transform: scale(0) rotate(-90deg); }
+      to   { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+
+    /* position absolute and svg assisted by claude.*/
+        </style>
     </head>
-    <body></body>
+    <body>
+       
+        <svg width="0" height="0" style="position:absolute">
+          <symbol id="flower" viewBox="0 0 200 200">
+<g fill="#b07c85" stroke="#75505c" stroke-width="0">
+  <ellipse cx="100" cy="54" rx="23" ry="38"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(45 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(90 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(135 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(180 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(225 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(270 100 100)"/>
+  <ellipse cx="100" cy="54" rx="23" ry="38" transform="rotate(315 100 100)"/>
+</g>
+<circle cx="100" cy="100" r="22" fill="#f4d380" />
+            <circle cx="100" cy="100" r="22" fill="#f4d380" />
+          </symbol>
+        </svg>
+
+        <svg class="flower bottom-left"><use href="#flower"/></svg>
+        <svg class="flower top-right"><use href="#flower"/></svg>
+
+        <p id="emotional">
+        EMOTIONAL DYSREGULATION
+            </p>
+        <p id="desc">
+        in ADHD, <br> 
+            it is the difficulty managing the 
+            intensity, duration, and   
+            expression of emotions in ways that fit a situation.<br>
+        </p>
+          <a href="6.html">next →</a>
+    </body>
+ 
+ 
 </html>

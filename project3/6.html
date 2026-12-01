@@ -2,7 +2,144 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>Title</title>
+        <title>emotional dysfunction</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+            /* Q = quadratic curve. M= move to (in the svg). needed 
+             * mathematical assistance again here for the sprouts! im very confused... */
+    body {
+        background: #ffff;    
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        min-height: 100vh;
+        margin: 0;
+        font-size: 100px;
+        font-family: "Bubbles";
+        color: #ca909a;
+        text-shadow: 3px 1px 6px #7d0e43, 0 0 6px ;
+    }
+    #wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;   
+        text-align: right;      
+    }
+    p {
+      padding: 0 5%;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+    #emotional {
+        color: #51765b;
+        padding-left: 70px;
+        animation-delay: 0s;
+        text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3); 
+    }
+    #desc {
+    margin-top: 0;          
+    padding-top: 0px;       
+    display: flex;
+    justify-content: center;
+    animation-delay: 0.5s;
+    animation: fadeIn 2s 2s forwards;
+}
+  #desc2 {
+      color: #609f53ff;
+   text-shadow: 4px 2px 0px rgba(0.5, 0, 0.5, 0.35);  
+      animation: fadeIn 4s 3s forwards;
+            }
+  a {
+    color: #c0777b;
+    position: fixed;
+    bottom: 30px;
+    right: 40px;
+    opacity: 0;
+    animation: fadeIn 4s 6s forwards;  
+}
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+   
+   .sprouts {
+  position: fixed;        /* so they stay in place. even though
+                           * it moves when i scroll... */   
+  left: 40px;
+  top: 35%;                    
+  transform: translateY(-50%);
+  width: 330px;                
+  height: 396px;             
+  z-index: -1;
+}
+    .grow {
+      transform-box: fill-box;
+      transform-origin: bottom center;   /* grows from the bottom! */
+      transform: scale(0);
+      animation: sprout 2.5s ease-out forwards;
+    }
+    .s1 { animation-delay: 1s; }
+    .s2 { animation-delay: 2s; }
+    .s3 { animation-delay: 3s; }
+    @keyframes sprout {
+      from { transform: scale(0); }
+      to   { transform: scale(1); }
+    }
+            
+        </style>
+        
     </head>
-    <body></body>
+    
+    <body>
+
+        <svg class="sprouts" viewBox="0 0 250 300"> 
+
+          <g class="grow s1">
+              
+            <path d="M60 300 Q55 230 60 170" stroke="#639270" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="42" cy="180" rx="24" ry="11" fill="#4d7d43" transform="rotate(-35 42 180)"/>
+            <ellipse cx="80" cy="165" rx="24" ry="11" fill="#609f53" transform="rotate(35 80 165)"/>
+          </g>
+
+        
+          <g class="grow s2">
+            <path d="M125 300 Q132 200 125 110" stroke="#51765b" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="103" cy="125" rx="28" ry="12" fill="#4d7d43" transform="rotate(-35 103 125)"/>
+            <ellipse cx="149" cy="108" rx="28" ry="12" fill="#609f53" transform="rotate(35 149 108)"/>
+    
+          </g>
+
+          <g class="grow s3">
+            <path d="M190 300 Q186 250 190 205" stroke="#51765b" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <ellipse cx="174" cy="213" rx="20" ry="9" fill="#4d7d43" transform="rotate(-35 174 213)"/>
+            <ellipse cx="206" cy="200" rx="20" ry="9" fill="#609f53" transform="rotate(35 206 200)"/>
+          </g>
+
+        </svg>
+
+   <div id="wrap">
+    <p id="emotional">
+    EXECUTIVE DYSFUNCTION
+    </p>
+    <p id="desc">
+    <br> 
+    a behavioral symptom that disrupts a person’s
+    ability to manage their own thoughts, emotions and actions.<br>
+    </p>
+    <p id="desc2">
+    such as: <br>
+-Poor Time Management <br>
+-Difficulty Planning And Organizing <br>
+-Working Memory Challenges <br>
+-Difficulty Switching Tasks <br>
+-Procrastination And Low Motivation <br>
+-Impulsivity And Poor Inhibitory Control
+    </p>
+</div>
+         <a href="7.html">next →</a>
+    </body>
 </html>

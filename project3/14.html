@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>resources</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+    body {
+        background: #c5797d;
+        text-align: center;
+        font-family: "Bubbles";
+        color: #ffffff;
+        padding: 40px;
+        text-shadow: 3px 1px 6px #ffffff, 0 0 6px black;
+    }
+    h1 {
+        font-size: 90px;
+        color: #ffffff;
+        text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3);
+    }
+    h2 {
+        font-size: 60px;
+        color: #282424;
+        margin-bottom: 10px;
+        text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
+    }
+    p {
+        font-size: 35px;
+        margin: 5px 0;
+    }
+    a {
+        color: #ffffff;
+    }
+    h1, h2, p {
+        opacity: 0;
+        animation: fadeIn 2s forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .one   { animation-delay: 1s; }
+    .two   { animation-delay: 3s; }
+        </style>
+    </head>
+    <body>
+        <h1>EDUCATE YOURSELF!</h1>
+
+        <h2 class="one">LEARN MORE</h2>
+        <p class="one"><a href="https://chadd.org">CHADD</a> - support and education for people with ADHD</p>
+        <p class="one"><a href="https://www.additudemag.com">ADDitude</a> - articles and guides on ADHD</p>
+        <p class="one"><a href="https://add.org">ADDA</a> - Attention Deficit Disorder Association, for adults with ADHD</p>
+
+        <h2 class="two">SOURCES</h2>
+        <p class="two"><a href="https://www.cdc.gov/adhd">CDC</a> - ADHD facts and data</p>
+        <p class="two"><a href="https://www.nimh.nih.gov">NIMH</a> - National Institute of Mental Health, ADHD research</p>
+ <p class="two"><a href="https://chadd.org/adhd-news/adhd-news-caregivers/the-attention-deficit-myth/">CHADD</a> 
+            - The Attention “Deficit” Myth </p>          
+        <p class="two"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12179154/">NIH</a> - Adult ADHD and comorbidities </p>
+
+        <p class="two"><a href="index.html">← start over</a></p>
+    </body>
+</html>

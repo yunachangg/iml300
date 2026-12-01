@@ -13,18 +13,19 @@
   </div>
 
   <div class="hint">scroll &darr;</div>
+  <a href="4.html">next →</a>
+  
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script>
+    /**
+this part was obviously assisted by claude idk what the math means...
+ */
     $('.line').each(function () {
       var words = $(this).text().trim().split(' ');
       var count = 0;
       $(this).empty();
         
-        
-/**
-this part was obviously assisted by claude idk what the math means...
- */
 
       words.forEach(function (word) {
         var $word = $('<span class="word"></span>');
@@ -53,8 +54,10 @@ this part was obviously assisted by claude idk what the math means...
         setTimeout(function () {
           $line.addClass('show');
         }, $line.data('time'));
+        
       });
     });
+
   </script>
 </body>
 </html>

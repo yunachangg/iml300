@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Page 2</title>
+  <style>
+    @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      text-align: center;
+      font-family: "Bubbles", sans-serif;
+      font-size: 60px;
+      background: #000;
+        background-image: url("assets/bluebg.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+
+    p {
+      margin: 0;
+      padding: 0 5%;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+
+    #first {
+      align-self: end;
+      padding-bottom: 100px;
+      animation-delay: 0s;
+      font-size: 100px;
+      color:#ffff;
+      text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3);
+      
+    }
+
+    #second {
+      align-self: start;
+      padding-top: 0px;
+      color: #fff;
+      text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+      animation: fadeIn 2s 2s forwards, glow 1.5s 4s infinite alternate;
+    }
+
+    #next {
+      position: fixed;
+      bottom: 30px;
+      right: 40px;
+      font-size: 40px;
+      color: #fff;
+      text-decoration: none;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 5s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+      }
+      100% {
+        text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 40px #00d4ff, 0 0 80px #00d4ff, 0 0 160px #00d4ff;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <p id="first">ADHD is not simply being 'lazy'. this is also not true!</p>
+  <p id="second">nor is it a trend <br>
+    -to look quirky <br>
+    -to act as if its a superpower <br>
+    -to behave as if its a trend to be neurodivergent.<br>
+    </p>
+
+<a id="next" href="10.html">click next &rarr;</a>
+</body>
+</html>

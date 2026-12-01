@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>it affects daily life</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;                 
+        font-family: "Bubbles";
+        color: #ffffff;
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+        background: #87ceeb;             
+        animation: sky 8s ease-in-out forwards;
+    }
+
+   
+    @keyframes sky {
+      from { background: #87ceeb; }
+      to   { background: #0b1d3a; }
+    }
+
+    /* needed help with the anchor point (Claude). used 'arm' to make a bottom 
+     * center anchor. */
+    #arm {
+        position: fixed;
+        left: 50%;
+        bottom: 0;
+        width: 0;
+        height: 0;
+        transform-origin: 0 0;          
+        animation: spin 8s ease-in-out forwards;
+    }
+    @keyframes spin {
+      from { transform: rotate(-90deg); } 
+      to   { transform: rotate(180deg); } 
+    }
+
+    #sun, #moon {
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        left: -75px;                    
+        border-radius: 50%;
+    }
+    #sun {
+        top: calc(-50vh - 75px);         
+        background: #ffd84d;
+        box-shadow: 0 0 60px #ffb300;
+    }
+    #moon {
+        top: calc(50vh - 75px);           
+        background: #f4f1de;
+        box-shadow: 0 0 40px #ffffff;
+    }
+
+    /* the text */
+    #top-text, #bottom-text {
+        position: fixed;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        text-align: center;
+        margin: 0;
+        opacity: 0;
+        animation: fadeIn 2s forwards;
+        z-index: 2;                      
+    }
+    #top-text {
+        top: 50px;
+        font-size: 80px;
+        animation-delay: 1s;
+    }
+    #bottom-text {
+        bottom: 30px;
+        font-size: 75px;
+        animation-delay: 3s;
+    }
+
+    a {
+        color: #ffffff;
+        position: fixed;
+        bottom: 30px;
+        right: 40px;
+        font-size: 40px;
+        opacity: 0;
+        animation: fadeIn 4s 8s forwards;
+        z-index: 2;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+        </style>
+    </head>
+    <body>
+        <div id="arm">
+            <div id="sun"></div>
+            <div id="moon"></div>
+        </div>
+
+        <p id="top-text">it affects daily life.</p>
+        <p id="bottom-text">from the moment you wake up, until you fall asleep, and in between.</p>
+
+        <a href="11.html">next →</a>
+    </body>
+</html>

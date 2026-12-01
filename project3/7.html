@@ -2,7 +2,119 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>Title</title>
+        <title>rejection sensitivity dysphoria</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+    body {
+        background: #196337;    
+            display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-size: 100px;
+    font-family: "Bubbles";
+    color: #ffffff;
+  text-shadow: 3px 1px 6px #ffffff, 0 0 6px black;
+        }
+             p {
+     
+      padding: 0 5%;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+    }
+a {
+    color: #6bb356;
+    position: fixed;     
+    bottom: 30px;       
+    right: 40px;    
+    opacity: 0;                     
+    animation: fadeIn 4s 4s forwards;
+    text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3); 
+}
+#emotional{
+    color: #63ae67;
+     align-self: end;
+    padding-right: 10px;
+      padding-bottom: 800px;
+      animation-delay: 0s;
+      text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.3); 
+       animation-delay: 0s;
+                
+            }
+     #desc {
+         padding-top: 200px;
+         padding-left: -100px;
+               display: flex;
+    justify-content: center;
+         animation-delay: 0.5s;
+           animation: fadeIn 2s 2s forwards;
+                
+            }
+                @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    /* grass */
+    #grass {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-end;
+      z-index: -1;                   /* using z-index allows text
+                                      * to be behind! */
+    }
+    .grass-piece {
+      width: 60px;
+      height: 150px;
+      background: #4a9a50;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);   /* triangle but i needed help with this again... */
+      transform: scaleY(0);
+      transform-origin: bottom;         /* grows up from bottom! */
+      animation: grow 2s ease-out forwards;
+    }
+    .tall {
+      height: 220px;
+      background: #6bb356;
+    }
+    @keyframes grow {
+      from { transform: scaleY(0); }
+      to   { transform: scaleY(1); }
+    }
+
+            </style>
     </head>
-    <body></body>
+    <body>
+        <div id="grass">
+            <div class="grass-piece"></div>
+            <div class="grass-piece tall"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece tall"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece tall"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece tall"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece"></div>
+            <div class="grass-piece tall"></div>
+        </div>
+
+        <p id="emotional">
+        REJECTION SENSITIVITY DYSPHORIA
+            </p>
+        <p id="desc">
+        in ADHD, <br> 
+            it is the extreme, sudden emotional pain triggered by real or perceived rejection, criticism, or failure.<br>
+        </p>
+          <a href="8.html">next →</a>
+    </body>
+ 
+ 
 </html>

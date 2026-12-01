@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>types of adhd</title>
+        <style>
+     @font-face {
+      font-family: "Bubbles";
+      src: url("Bubbles.ttf");
+    }
+    body {
+        background: #a2c5ae;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 40px 0;
+        font-family: "Bubbles";
+        color: #ffffff;
+        text-shadow: 3px 1px 6px #ffffff, 0 0 6px black;
+    }
+    h1 {
+        font-size: 100px;
+        color: #239f47;
+        text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
+        margin: 0 0 20px 0;
+        opacity: 0;
+        animation: fadeIn 2s forwards;
+    }
+    .type {
+        max-width: 70%;
+        text-align: center;
+        margin-bottom: 30px;
+        opacity: 0;
+        animation: fadeIn 2s forwards;
+    }
+    .type h2 {
+        font-size: 75px;
+        color: #51765b;
+        margin: 0;
+        text-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+    }
+    .type p {
+        font-size: 50px;
+        margin: 10px 0 0 0;
+    }
+    #type1 { animation-delay: 2s; }
+    #type2 { animation-delay: 4s; }
+    #type3 { animation-delay: 6s; }
+    a {
+        color: white;
+        position: fixed;
+        bottom: 30px;
+        right: 40px;
+        font-size: 40px;
+        opacity: 0;
+        animation: fadeIn 4s 8s forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+        </style>
+    </head>
+    <body>
+        <h1>TYPES OF ADHD</h1>
+
+        <div class="type" id="type1">
+            <h2>INATTENTIVE</h2>
+            <p>
+           this type is not about outward disruption and more about an internal struggle to regulate attention. People with this do not lack focus. 
+                they struggle to direct and sustain it on demand, especially when tasks are repetitive or unstimulating.
+            </p>
+        </div>
+
+        <div class="type" id="type2">
+            <h2>HYPERACTIVE-IMPULSIVE</h2>
+            <p>
+            Constant restlessness, fidgeting, and a need to move. Often needs constant stimulation or immediate action.
+            </p>
+        </div>
+
+        <div class="type" id="type3">
+            <h2>COMBINED</h2>
+            <p>
+            A mix of both. Shows significant signs of inattention as well as
+            hyperactivity and impulsivity.
+            </p>
+        </div>
+
+        <a href="12.html">next →</a>
+    </body>
+</html>
