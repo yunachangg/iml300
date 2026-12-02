@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
 <meta charset="UTF-8">
 
 <style>
@@ -14,7 +15,7 @@
   }
 
   body {
-    background: #2d6343;
+    background: #8790b3;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -24,34 +25,32 @@
 
   svg { overflow: visible; }
 
-  /* trunk and branches scale!! */
-  .trunk, .branch {
-    transform-box: fill-box;
-    transform-origin: bottom;
-    transform: scale(0);
-    animation: grow 1s forwards;
+  /* tree growwwww */
+ .tree {
+  transform-origin: 200px 380px;
+  transform: scale(0);
+  opacity: 0;                        
+  animation: grow 1.5s ease-out forwards;
+}
+
+@keyframes grow {
+  to {
+    transform: scale(1);
+    opacity: 1;                      
   }
+}
+
   .trunk  { fill: #2b231f; }
   .branch { fill: none; stroke: #2b231f; stroke-linecap: round; }
 
-  /* circles pop in */
-  .leaf {
-    transform-box: fill-box;
-    transform-origin: center;
-    transform: scale(0);
-    animation: grow 0.5s forwards;
-  }
-
-  @keyframes grow {
-    to { transform: scale(1); }
-  }
-
-  text {
-    font-family: "Bubbles";
-    font-size: 25px;
-    fill: white;
-    text-shadow: 0 0 6px #0d109e, 0 0 6px ;  
-  }
+ text {
+  font-family: "Bubbles";
+  font-size: 25px;
+  fill: white;
+  text-shadow: 0 0 6px #0d109e, 0 0 6px ;
+  opacity: 0;                        
+  animation: fade 1s 1.5s forwards; 
+}
 
   .link {
     position: fixed;
@@ -62,61 +61,51 @@
     font-family: "Genty";
     font-size: 35px;
     color: #2b231f;
-    text-shadow: 0 0 6px white, 0 0 6px white;   
+    text-shadow: 0 0 6px white, 0 0 6px white;
     opacity: 0;
-    animation: fade 1s 2.6s forwards;
+    animation: fade 1s 2.2s forwards;
   }
   @keyframes fade {
     to { opacity: 1; }
   }
-</style>
-
-</head>
-<body>
+    /* SVG M,Q,L coordinates assisted by claude*/
+</style> </head> <body>
 
 <svg width="1080" height="1000" viewBox="0 0 400 400">
 
-  <g class="tree">   
+  <g class="tree">
 
     <path class="trunk" d="M 175 380 Q 188 280 188 180 L 212 180 Q 212 280 225 380 Z" />
 
-    <path class="branch" stroke-width="16" style="animation-delay:0.6s" d="M 195 270 Q 140 250 90 200" />
-    <path class="branch" stroke-width="16" style="animation-delay:0.8s" d="M 205 250 Q 260 230 310 180" />
-    <path class="branch" stroke-width="13" style="animation-delay:1.0s" d="M 196 205 Q 155 160 135 100" />
-    <path class="branch" stroke-width="13" style="animation-delay:1.2s" d="M 204 195 Q 245 150 265 90" />
+    <path class="branch" stroke-width="16" d="M 195 270 Q 140 250 90 200" />
+    <path class="branch" stroke-width="16" d="M 205 250 Q 260 230 310 180" />
+    <path class="branch" stroke-width="13" d="M 196 205 Q 155 160 135 100" />
+    <path class="branch" stroke-width="13" d="M 204 195 Q 245 150 265 90" />
 
-    <g class="leaf" style="animation-delay:1.3s">
-      <circle fill="#6686bb" cx="90" cy="200" r="55" />
-      <text>
-        <tspan x="45" y="200" dy="-7">emotional</tspan>
-        <tspan x="60" y="200" dy="7">deregulation</tspan>
-      </text>
-    </g>
+    <circle fill="#6686bb" cx="90" cy="200" r="55" />
+    <text>
+      <tspan x="45" y="200" dy="-7">emotional</tspan>
+      <tspan x="60" y="200" dy="7">deregulation</tspan>
+    </text>
 
-    <g class="leaf" style="animation-delay:1.5s">
-      <circle fill="#5966e2" cx="310" cy="180" r="50" />
-      <text>
-        <tspan x="290" y="180" dy="-7">attention</tspan>
-        <tspan x="270" y="180" dy="7">deregulation</tspan>
-      </text>
-    </g>
+    <circle fill="#5966e2" cx="310" cy="180" r="50" />
+    <text>
+      <tspan x="290" y="180" dy="-7">attention</tspan>
+      <tspan x="270" y="180" dy="7">deregulation</tspan>
+    </text>
 
-    <g class="leaf" style="animation-delay:1.7s">
-      <circle fill="#59c3df" cx="135" cy="100" r="50" />
-      <text>
-        <tspan x="95" y="100" dy="-7">executive</tspan>
-        <tspan x="105" y="100" dy="7">dysfunction</tspan>
-      </text>
-    </g>
+    <circle fill="#59c3df" cx="135" cy="100" r="50" />
+    <text>
+      <tspan x="95" y="100" dy="-7">executive</tspan>
+      <tspan x="105" y="100" dy="7">dysfunction</tspan>
+    </text>
 
-    <g class="leaf" style="animation-delay:1.9s">
-      <circle fill="#276eb9" cx="265" cy="90" r="50" />
-      <text>
-        <tspan x="245" y="90" dy="-14">rejection</tspan>
-        <tspan x="225" y="90" dy="0">sensitivity</tspan>
-        <tspan x="245" y="90" dy="14">disorder</tspan>
-      </text>
-    </g>
+    <circle fill="#276eb9" cx="265" cy="90" r="50" />
+    <text>
+      <tspan x="245" y="90" dy="-14">rejection</tspan>
+      <tspan x="225" y="90" dy="0">sensitivity</tspan>
+      <tspan x="245" y="90" dy="14">disorder</tspan>
+    </text>
 
   </g>
 

@@ -45,9 +45,10 @@
         position: absolute;
         width: 150px;
         height: 150px;
-        left: -75px;                    
+        left: -103px;                    
         border-radius: 50%;
     }
+   /* needed help with the calc here too. */
     #sun {
         top: calc(-50vh - 75px);         
         background: #ffd84d;
@@ -59,7 +60,6 @@
         box-shadow: 0 0 40px #ffffff;
     }
 
-    /* the text */
     #top-text, #bottom-text {
         position: fixed;
         left: 50%;
@@ -77,10 +77,11 @@
         animation-delay: 1s;
     }
     #bottom-text {
-        bottom: 30px;
-        font-size: 75px;
-        animation-delay: 3s;
-    }
+    bottom: 30px;
+    font-size: 75px;
+    animation-delay: 4s;                     
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.8); 
+}
 
     a {
         color: #ffffff;
