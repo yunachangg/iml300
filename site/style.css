@@ -1,56 +1,119 @@
- @font-face {
-      font-family: "Bubbles";
-      src: url("Bubbles.ttf");
-    }
-body {
-      background-color: #76d8ff;
-       color: #03a3ff;
-    font-family: Bubbles;
-    
-     }
-p {
-    font-size: 100px;
-     text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.2); 
-    color: #0b3da4ff
+@font-face {
+  font-family: "Bubbles";
+  src: url("assets/Bubbles.ttf");
+}
+@font-face {
+  font-family: "Nexa";
+  src: url("assets/Nexa-Heavy.ttf");
+}
 
+body {
+  margin: 0;
+  padding: 24px;
+  background: linear-gradient(#b8ecff, #76d8ff, #4fc3f7);
+  background-attachment: fixed;
+  color: #03a3ff;
+  font-family: "Bubbles", cursive;
+  text-align: center;
 }
-a {
-    font-size: 75px;
+
+body > div {
+  max-width: 900px;
+  margin: 0 auto 20px;
 }
+body > div::after {
+  content: "--hello i am a divider--";
+  display: block;
+  margin-top: 30px;
+  font-size: 50px;
+  color: white;
+  text-shadow: 0 0 8px #004aff;
+}
+
 h1 {
-    font-size: 120px;
-     text-shadow: 3px 1px 6px #007bff, 0 0 6px white;
+  font-size: clamp(100px, 8vw, 120px);
+  text-shadow: 3px 1px 6px #007bff, 0 0 6px white;
 }
+
 h2 {
-    font-size: 60px;
-    color: #ffffff;
-       text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.15); 
+  font-size: clamp(26px, 5vw, 60px);
+  color: #ffffff;
+  text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.15);
 }
+
+.welcome {
+  font-size: clamp(28px, 5vw, 100px);
+  color: #0b3da4;
+  text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.2);
+}
+
+
+a {
+  display: inline-block;
+  font-size: clamp(20px, 3.5vw, 40px);
+  color: #0b3da4;
+  background: white;
+  padding: 6px 24px;
+  margin: 6px 0;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 3px 3px 1px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+a:hover {
+  transform: scale(1.1);
+}
+
+/* images float like they're underwater */
+img {
+  width: 22%;
+  height: auto;
+  margin: 6px;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+iframe {
+  width: 100%;
+  max-width: 650px;
+  margin: 14px 0;
+  border: 5px solid white;
+  border-radius: 28px;
+  box-shadow: 0 0 15px white;
+}
+
 ul {
-    font-size: 20px;
-    color: white;   
+  list-style: none;
+  padding: 0;
+  color: white;
 }
- @font-face {
-      font-family: "Nexa";
-      src: url("Nexa-Heavy.ttf");
-    }
-p1 {
-    color: #0b3da4ff;
-    font-family: 'Nexa';
-    font-size: 25px;
-    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.3); 
+
+
+.text {
+  max-width: 760px;
+  margin: 10px auto 24px;
+  font-family: "Nexa", Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1.6;
+  text-align: left;
+  color: #0b3da4;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.3);
 }
-p2 {
-    font-family: 'Nexa';
-    font-size: 15px;
-    color: black;
+
+.vibe .text {
+  color: black;
+  text-shadow: none;
 }
+
 footer {
-    font-size: 50px;
-    color: #25399a;
-    text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.15); 
-}
-vibe {
-    color: white;
-    font-size: 20px;
+  max-width: 900px;
+  margin: 0 auto 36px;
+  font-family: "Nexa", Arial, sans-serif;
+  font-size: 24px;
+  line-height: 1.6;
+  text-align: left;
+  color: #25399a;
+  text-shadow: 4px 4px 1px rgba(0, 0, 0, 0.15);
 }
