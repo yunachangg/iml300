@@ -71,18 +71,15 @@ img {
 }
 
 iframe {
-  width: 100%;
-  max-width: 650px;
+  width: 650px;
+  height: 500px;
+  max-width: 100%;
   margin: 14px 0;
-  border: 5px solid white;
-  border-radius: 28px;
-  box-shadow: 0 0 15px white;
+  border: none;
 }
-
-ul {
-  list-style: none;
-  padding: 0;
-  color: white;
+ul iframe {
+  width: 500px;
+  height: 400px;
 }
 
 
